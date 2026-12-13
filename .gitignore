@@ -1,0 +1,3 @@
+# eval logs hold full transcripts and local paths: keep them local
+tests/eval-results/*/logs/
+__pycache__/

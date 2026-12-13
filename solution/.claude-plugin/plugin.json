@@ -1,5 +1,8 @@
 {
   "name": "never-say-it-twice",
   "version": "0.1.0",
-  "description": "My entry for the Never say it twice challenge."
+  "description": "A project memory kept by hooks: remembers what was agreed and why, ends rules when their condition is met, applies them only where they belong, learns from failed commands, keeps CLAUDE.md clean, and blocks a rule being broken again. No network or model calls.",
+  "author": { "name": "Manuel Lecaro" },
+  "license": "MIT",
+  "keywords": ["memory", "rules", "hooks", "claude-md", "lessons"]
 }

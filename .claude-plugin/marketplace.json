@@ -1,11 +1,13 @@
 {
   "name": "never-say-it-twice",
-  "owner": { "name": "Your name" },
+  "owner": {
+    "name": "Manuel Lecaro"
+  },
   "plugins": [
     {
       "name": "never-say-it-twice",
       "source": "./solution",
-      "description": "My entry for the Never say it twice challenge."
+      "description": "A project memory kept by hooks: remembers what was agreed and why, ends rules when their condition is met, applies them only where they belong, learns from failed commands, keeps CLAUDE.md clean, and blocks a rule being broken again."
     }
   ]
 }
